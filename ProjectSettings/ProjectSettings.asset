@@ -412,7 +412,8 @@ PlayerSettings:
   openGLRequireES31AEP: 0
   openGLRequireES32: 0
   m_TemplateCustomTags:
-    PRODUCT_DESCRIPTION: "Jeux 2d r\xE9alis\xE9 lors du cours de  "
+    PRODUCT_DESCRIPTION: "Jeux 2d  platformer r\xE9alis\xE9 lors du cours d'int\xE9ractivit\xE9
+      ludique  "
   mobileMTRendering:
     Android: 1
     iPhone: 1
