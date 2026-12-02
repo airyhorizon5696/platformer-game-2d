@@ -113,7 +113,23 @@
   - **Auteur :** OxidVideos
   - **Source :** https://pixabay.com/users/oxidvideos-37598254/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=409364%22%3EAlex%3C/a%3E
   - **Licence :** Pixabay Content License
+ - **Asset :** The Search
+  - **Type :** Musique
+  - **Auteur :** Pixverses (@Pixverses)
+  - **Source :** https://www.youtube.com/watch?v=UqqHDL7dA9g
+  - **Licence :** À compléter
 
+- **Asset :** An Ancient King 👑
+  - **Type :** Musique
+  - **Auteur :** Pixverses (@Pixverses)
+  - **Source :** https://www.youtube.com/watch?v=N9lv4yXXCyo
+  - **Licence :** À compléter
+
+- **Asset :** The Oldest Mage
+  - **Type :** Musique
+  - **Auteur :** Pixverses (@Pixverses)
+  - **Source :** https://www.youtube.com/watch?v=tZw3NCrqwHc
+  - **Licence :** À compléter
 - **Asset :** Arcade Button Press FX
   - **Type :** Effet sonore
   - **Auteur :** sqkriwvy
