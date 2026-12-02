@@ -130,33 +130,42 @@ https://www.youtube.com/watch?v=ERXFU4JRPNI&t=11s Trail effect and jump
   - **Source :** https://ateliermagicae.itch.io/pixel-ui-sound-effects
   - **Licence :** Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-- **Asset :** À COMPLÉTER (titre de la piste)
+- **Asset :** j'ai oublier le nom 
   - **Type :** Musique
   - **Auteur :** OxidVideos
-  - **Source :** À COMPLÉTER (lien de la piste)
+  - **Source :** https://pixabay.com/users/oxidvideos-37598254/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=409364%22%3EAlex%3C/a%3E
   - **Licence :** Pixabay Content License
 
 - **Asset :** Arcade Button Press FX
   - **Type :** Effet sonore
-  - **Auteur :** À COMPLÉTER
-  - **Source :** À COMPLÉTER
-  - **Licence :** À COMPLÉTER
+  - **Auteur :** sqkriwvy
+  - **Source :** https://samplefocus.com/samples/arcade-button-press-fx
+  - **Licence :** Standard Licensing - Royalty Free!
 
 - **Asset :** Arcade Zing FX
   - **Type :** Effet sonore
-  - **Auteur :** À COMPLÉTER
-  - **Source :** À COMPLÉTER
-  - **Licence :** À COMPLÉTER
+  - **Auteur :**  5o95 70
+  - **Source :** https://samplefocus.com/samples/arcade-zing-fx
+  - **Licence :** Standard Licensing - Royalty Free!
 
 - **Asset :** Game Dash Whoosh Sound Effect
   - **Type :** Effet sonore
-  - **Auteur :** À COMPLÉTER
-  - **Source :** À COMPLÉTER
-  - **Licence :** CC0 (selon le titre, à vérifier sur la page)
- 
+  - **Auteur :** je n'es plus accès a la source
+  - **Source :** je n'es plus accès a la source
+  - **Licence :** CC0 
+    
+ - **Asset :** Coin Collect Retro
+  - **Type :** Effet sonore
+  - **Auteur :** Lesiakower
+  - **Source :** https://pixabay.com/sound-effects/film-special-effects-coin-collect-retro-8-bit-sound-effect-145251/
+  - **Licence :** CC0
+    
+ - **Asset :** Videogame Death Sound
+  - **Type :** Effet sonore
+  - **Auteur :** Fupicat (Freesound)
+  - **Source :** https://pixabay.com/sound-effects/film-special-effects-videogame-death-sound-43894/
+  - **Licence :** CC0 
 
-Sound Effect by <a href="https://pixabay.com/users/lesiakower-25701529/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=145251">Lesiakower</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=145251">Pixabay</a>
-[https://pixabay.com/users/lesiakower-25701529/](https://pixabay.com/sound-effects/film-special-effects-coin-collect-retro-8-bit-sound-effect-145251/)
 
 https://admurin.itch.io/parallax-backgrounds-caves
 
