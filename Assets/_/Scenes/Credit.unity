@@ -176,7 +176,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "<b>Scripts</b>\n<b>BackgroundContr...</b> : par Christophe \n<b>ButtonSounds</b>
+  m_text: "<b>Scripts</b>\n<b>BackgroundController</b> : par Christophe \n<b>ButtonSounds</b>
     : par Claude (Anthropic)\n<b>CameraFollow</b> : par Claude (Anthropic)\n<b>DeathSequence</b>
     : par Claude (Anthropic)\n<b>MouseParallax</b> : par Claude (Anthropic)\n<b>PauseMenu</b>
     : par Claude (Anthropic)\n<b>PlayerAudio</b> : par Claude (Anthropic)\n<b>PlayerCombat</b>
@@ -2555,7 +2555,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &705141611
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3110,7 +3110,7 @@ MonoBehaviour:
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: Victoire
+          m_StringArgument: Accueil
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &1252054994
