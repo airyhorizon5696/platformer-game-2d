@@ -32,5 +32,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_/Scenes/Victoire.unity
     guid: 3b089c1a3246bb44cafa1ec593c450aa
+  - enabled: 1
+    path: Assets/_/Scenes/Credit_victoire.unity
+    guid: 7deb7a7e2faa2674f95a09ed98e00c3c
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
