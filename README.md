@@ -160,7 +160,10 @@
   - **Type :** Effet sonore
   - **Auteur :** Fupicat (Freesound)
   - **Source :** https://pixabay.com/sound-effects/film-special-effects-videogame-death-sound-43894/
-  - **Licence :** CC0 
+  - **Licence :** CC0
+
+## Remerciment
+- Scott Mitchell
 
 
 
