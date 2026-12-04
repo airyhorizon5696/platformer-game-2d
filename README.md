@@ -162,8 +162,10 @@
   - **Source :** https://pixabay.com/sound-effects/film-special-effects-videogame-death-sound-43894/
   - **Licence :** CC0
 
+  - CES par Jean François Cartier : https://github.com/jfcmontmorency/collider-event-system
+
 ## Remerciment
-- Scott Mitchell
+- Scott Mitchell @CLEVERCLAW
 
 
 
