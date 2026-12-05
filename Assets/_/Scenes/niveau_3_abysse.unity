@@ -173593,7 +173593,7 @@ MonoBehaviour:
     rid: 8850845669041111040
   m_FalloffIntensity: 0.5
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 0.15
+  m_Intensity: 0.3
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
   m_ApplyToSortingLayers: 000000006be15931c115b1c1ed1707f5cbfb4d5967e6865f9d794d1a
